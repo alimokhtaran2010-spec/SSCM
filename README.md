@@ -45,9 +45,8 @@ Helps create a more consistent content structure across the website.
 Supports ongoing SEO content maintenance.
 Plugin Information
 
-مشخصه
 
-مقدار
+
 
 Plugin Name
 
@@ -78,4 +77,3 @@ Category
 AI & SEO Content Management
 
 SSCM – Smarter Content Management, Better SEO.
-معرفی فارسی افزونه SSCM
